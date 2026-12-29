@@ -174,12 +174,46 @@ header {
     font-size: 2rem;
     margin-bottom: 2.5rem;
 }
+.contributor-search {
+    width: min(100%, 480px);
+    margin: 0 auto 2rem;
+    text-align: left;
+}
+.contributor-search-label {
+    display: block;
+    color: #A1A1AA;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+.contributor-search-input {
+    width: 100%;
+    padding: 0.85rem 1rem;
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 10px;
+    background: rgba(255,255,255,0.05);
+    color: #FFFFFF;
+    font: inherit;
+}
+.contributor-search-input::placeholder {
+    color: #6B7280;
+}
+.contributor-search-input:focus {
+    outline: 2px solid #7F5AF0;
+    outline-offset: 2px;
+}
 .contributors-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 25px;
     max-width: 1200px;
     margin: auto;
+}
+.no-contributors-message {
+    color: #A1A1AA;
+    margin-top: 1.5rem;
+}
+.no-contributors-message[hidden] {
+    display: none;
 }
 @media (max-width: 900px) {
     .contributors-grid {
@@ -206,6 +240,9 @@ header {
     min-height: 280px;
 
     transition: all 0.3s ease;
+}
+.card[hidden] {
+    display: none;
 }
 .card:hover {
     transform: scale(1.05);
@@ -245,6 +282,11 @@ header {
     font-weight: 700;
     margin: 0.5rem 0;
     text-align: center;
+}
+.joined-date {
+    color: #6B7280;
+    font-size: 0.8rem;
+    margin-bottom: 0.5rem;
 }
 .bio {
     color: #A1A1AA;

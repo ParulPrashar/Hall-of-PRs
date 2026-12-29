@@ -51,6 +51,16 @@
 
 <section class="contributors-section">
     <h2 class="contributors-title">Contributors</h2>
+    <div class="contributor-search">
+        <label class="contributor-search-label" for="contributor-search">Search contributors</label>
+        <input
+            id="contributor-search"
+            class="contributor-search-input"
+            type="search"
+            placeholder="Search by name..."
+            autocomplete="off"
+        >
+    </div>
     <div class="contributors-grid">
         <!-- SAMPLE CARD (COPY THIS TEMPLATE) -->
 
@@ -68,7 +78,7 @@
             </button>
         </div> -->
                 
-        <div class="card">
+        <div class="card" id="owner">
             <div class="badge">
                 <div class="medal"><span class="number">1</span></div>
                 <p class="badge-text">FIRST PR</p>
@@ -6903,6 +6913,9 @@
 
         <!-- END: ADD YOUR CARD ABOVE THIS LINE -->
     </div>
+    <p class="no-contributors-message" id="no-contributors-message" role="status" hidden>
+        No contributors match your search.
+    </p>
 </section>
 
 <div class="popup" id="popup">
